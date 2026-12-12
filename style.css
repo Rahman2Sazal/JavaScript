@@ -1,5 +1,23 @@
-body {
-    font-family: verdana;
-    font-size: 2em;
-    
+#countLabel{
+    display:block;
+    text-align:center;
+    font-size: 4em;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
 }
+
+#btnContainer{
+    text-align:center
+}
+
+.buttons{
+    padding: 10px 20px;
+    font-size: 0.9em;
+    color:antiquewhite;
+    background-color:rgba(29, 28, 28, 0.586);
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.5s;
+ }
+ .buttons:hover{
+    background-color:rgb(12, 9, 219)
+ }
