@@ -21,3 +21,19 @@
  .buttons:hover{
     background-color:rgb(12, 9, 219)
  }
+
+
+ body{
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    text-align:center;
+ }
+
+ #myRandomBtn{
+    font-size:3em;
+    padding: 10px 20px;
+    border-radius:5px;
+    
+ }
+ #myLabel{
+   font-size:3em;
+ }
