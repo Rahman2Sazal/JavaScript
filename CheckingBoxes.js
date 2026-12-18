@@ -44,6 +44,7 @@ mySubmit.onclick= function(){
        {
          subResult.textContent = `Subscription Status: You are not subscribed to any services.
          Please subscribe first.`;
+         paymentMethodResult.textContent=`My Payment Method Status: Undefined`;
          
        }
     
