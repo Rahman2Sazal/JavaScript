@@ -2,9 +2,49 @@
  body{
     font-family:Verdana, Geneva, Tahoma, sans-serif;
     text-align:left;
+    background-color:rgb(222, 222, 216)l;
  }
 
+ h1{
+   color:rgb(77, 131, 131);
+ }
 
-#mySubmit{
-   font-size: 1em;
+form{
+   background-color:rgb(232, 226, 226);
+   text-align: center;
+   max-width:  400px;
+   margin: auto;
+   padding: 25px;
+   border-radius: 10px;
+   box-shadow: 5px 5px 15px
+
+}
+label
+{
+   font-weight: bold;
+}
+
+
+#textBox
+{
+   width:100px
+   
+
+}
+#button
+{  
+   background-color:rgb(22, 239, 167);
+   padding: 10px;
+   border-radius:5px;
+   cursor: pointer;
+}
+
+#result1
+{
+   font-size: 1.2em;
+}
+
+#result2
+{
+   font-size: 1.2em;
 }
